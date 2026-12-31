@@ -1,0 +1,3 @@
+# Files Git should never save
+.env
+node_modules/
